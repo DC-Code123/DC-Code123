@@ -1,4 +1,7 @@
-- 👋 Hi, I’m @DC-Code123
-- 👀 I’m interested in Embedded systems engineering
-- 🌱 I’m currently learning Rust as a tool for Embedded systems
-- 📫 How to reach me: GMAIL: Distinctcode123@gmail.com
+Hi, I am D. C. Alain
+I am from Rwanda and I am a person with big dreams of becoming a great CEO
+
+I am currently learning a lot of things relating to AI, robotics and embedded systems
+That is where I wish to innovate in the future.
+
+You can reach me via gmail: distinctcode123@gmail.com or instagram: @d.cyuzuzo.alain
